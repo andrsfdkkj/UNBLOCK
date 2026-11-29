@@ -1,3 +1,5 @@
+// EXTREMAMENTE BÁSICO TROPA
+
 #include <stdio.h>
  
 int main() {
