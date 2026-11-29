@@ -6,7 +6,7 @@ Depois da prova, chega o momento da premiação. Porém, em meio à empolgação
 A entrada contém cinco linhas, cada uma com um inteiro NATURAL *N* (0 <= *N* <= 100), representando a quantidade de problemas resolvidos por uma equipe. É garantido que os cinco valores são distintos.
 # Output
 Imprima um único inteiro - a quantidade de balões conquistados pela equipe vencedora da Maratona UnB de Programação.
-# Example
+# Example (1)
 |standart input|standart output
 | --- | --- |
 |3| 9|
