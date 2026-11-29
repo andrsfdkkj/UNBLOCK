@@ -8,7 +8,7 @@ A entrada contém uma única linha com dois inteiros *A* e *B* (1 <= *A*,*B* <= 
 # **Output**
 Imprima um único inteiro: o total de calouros esperando o Transminhocão.
 
-# **3 Examples**
+# **Examples (3)**
 
 | standart input | standart output |
 |:---:|:---:|
